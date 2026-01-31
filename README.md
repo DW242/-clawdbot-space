@@ -1,0 +1,2 @@
+# -clawdbot-space
+mybot
